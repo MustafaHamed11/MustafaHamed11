@@ -3,7 +3,7 @@
 <p align="center"><b>Data Analyst · BI Developer · builder of small tools that solve real problems</b></p>
 
 <p align="center">
-  📍 Az Zulfi, Saudi Arabia &nbsp;·&nbsp; 🐺 WOLF &nbsp;·&nbsp; 💜 Purple
+🐺 WOLF &nbsp;·&nbsp; 💜 Purple
 </p>
 
 ---
