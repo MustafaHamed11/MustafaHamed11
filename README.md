@@ -4,19 +4,7 @@
 
 <p align="center"><b>Data Analyst · BI Developer · builder of small tools that solve real problems</b></p>
 
-<p align="center">
-🐺 WOLF &nbsp;·&nbsp; 💜 Purple
-</p>
-
 ---
-
-### 🚀 Featured project
-
-<p align="center"><a href="https://github.com/MustafaHamed11/Purple"><img src="https://raw.githubusercontent.com/MustafaHamed11/Purple/main/docs/images/banner.svg" width="100%" alt="Purple — floating glass shell for Windows 11"></a></p>
-
-**[Purple](https://github.com/MustafaHamed11/Purple)** — a floating glass shell for Windows 11.
-Deep purple islands instead of a taskbar: widgets on screen, system meters, and prayer times
-by automatic location, calculated offline. One 4 MB file, written in Rust, no telemetry.
 
 ### 🛠️ What I work with
 
@@ -38,7 +26,7 @@ by automatic location, calculated offline. One 4 MB file, written in Rust, no te
 
 ### 📊 About me
 
-- Data Analyst working in passenger transport operations in Saudi Arabia
+- Data Analyst working in passenger transport operations
 - I turn messy operational data — fleets, trips, tenders, GPS — into dashboards and decisions
 - I build desktop tools and automation for the office, and small apps for myself
 - Currently learning DataOps and building in public
@@ -46,5 +34,3 @@ by automatic location, calculated offline. One 4 MB file, written in Rust, no te
 ### 📫 Reach me
 
 - GitHub: [@MustafaHamed11](https://github.com/MustafaHamed11)
-
-<p align="center"><i>Build it, measure it, make it purple.</i> 💜</p>
