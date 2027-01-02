@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Mustafa Hamed (Gengar) — Data Analyst, BI Developer, builder of free Windows tools" />
+  <img src="assets/header.svg" width="100%" alt="Gengar — Data Analyst, BI Developer, builder of free Windows tools" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Gengvr&label=PROFILE%20VIEWS&color=8b5cf6&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/badge/OPEN%20TO-WORK-7c3aed?style=flat-square" alt="Open to work" />
-  <img src="https://img.shields.io/badge/AKA-GENGAR-ef4444?style=flat-square" alt="aka Gengar" />
+  <img src="https://img.shields.io/badge/GENGAR-ef4444?style=flat-square" alt="Gengar" />
   <img src="https://img.shields.io/badge/FREE%20TOOLS-NO%20SUBSCRIPTION-0d1117?style=flat-square" alt="Free tools, no subscription" />
 </p>
 
@@ -13,7 +13,7 @@
 
 ## `01` — ABOUT
 
-**Mustafa Hamed**, aka **Gengar** 👻 — purple ghost energy, serious data.
+**Gengar** 👻 — purple ghost energy, serious data.
 
 Data Analyst with **4+ years** turning high-volume operational data into decisions leadership can act on. I lead analytics for a **300+ bus operation** — GPS/telematics, dispatch, fuel and maintenance — building real-time Power BI dashboards and automating reporting with SQL and Python.
 
