@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120" role="img" aria-label="Most used languages">
+ <rect x="0.5" y="0.5" width="399" height="119" rx="10" fill="#0d1117" stroke="#30363d"/>
+ <text x="25" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#a78bfa">Most used languages</text>
+ <clipPath id="bar"><rect x="25" y="52" width="350" height="14" rx="7"/></clipPath>
+ <g clip-path="url(#bar)"><rect x="25.0" y="52" width="116.5" height="14" fill="#e34c26"/><rect x="141.5" y="52" width="116.5" height="14" fill="#f1e05a"/><rect x="258.1" y="52" width="116.5" height="14" fill="#dea584"/></g>
+ <circle cx="31" cy="92" r="6" fill="#e34c26"/><text x="43" y="97" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#c9d1d9">HTML 33.3%</text><circle cx="149" cy="92" r="6" fill="#f1e05a"/><text x="161" y="97" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#c9d1d9">JavaScript 33.3%</text><circle cx="267" cy="92" r="6" fill="#dea584"/><text x="279" y="97" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#c9d1d9">Rust 33.3%</text>
+ <text x="25" y="114" font-family="Segoe UI,Arial,sans-serif" font-size="9.5" fill="#8b949e">Primary language across 6 public code repos (2 each)</text>
+</svg>
