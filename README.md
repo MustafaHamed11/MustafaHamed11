@@ -1,10 +1,11 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Mustafa Hamed — Data Analyst, BI Developer, builder of free Windows tools" />
+  <img src="assets/header.svg" width="100%" alt="Mustafa Hamed (Gengar) — Data Analyst, BI Developer, builder of free Windows tools" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Gengvr&label=PROFILE%20VIEWS&color=8b5cf6&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/badge/OPEN%20TO-WORK-7c3aed?style=flat-square" alt="Open to work" />
+  <img src="https://img.shields.io/badge/AKA-GENGAR-ef4444?style=flat-square" alt="aka Gengar" />
   <img src="https://img.shields.io/badge/FREE%20TOOLS-NO%20SUBSCRIPTION-0d1117?style=flat-square" alt="Free tools, no subscription" />
 </p>
 
@@ -12,12 +13,14 @@
 
 ## `01` — ABOUT
 
+**Mustafa Hamed**, aka **Gengar** 👻 — purple ghost energy, serious data.
+
 Data Analyst with **4+ years** turning high-volume operational data into decisions leadership can act on. I lead analytics for a **300+ bus operation** — GPS/telematics, dispatch, fuel and maintenance — building real-time Power BI dashboards and automating reporting with SQL and Python.
 
 Off the clock, I build **free Windows tools** and ship them in public: gaming tweaks with one-click undo, a Fluent/Acrylic download manager, a universal games launcher, and a glassmorphism taskbar. No subscriptions, no licenses, no accounts — download and run.
 
 - 📊 **BI first** — Power BI (DAX, modelling), SQL, Python, ETL pipelines, KPI storytelling
-- 🐺 **Builder second** — Rust, Electron and JavaScript desktop apps with real releases
+- 👻 **Builder second** — Rust, Electron and JavaScript desktop apps with real releases
 - 🎓 Google Business Intelligence Professional Certificate · 36 DataCamp courses · B.Sc. Computer Science
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -90,4 +93,4 @@ Off the clock, I build **free Windows tools** and ship them in public: gaming tw
   </a>
 </p>
 
-<p align="center"><sub>Data in. Decisions out. Tools shipped free. 🐺</sub></p>
+<p align="center"><sub>Data in. Decisions out. Tools shipped free. 👻 Gengar</sub></p>
